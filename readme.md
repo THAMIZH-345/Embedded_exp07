@@ -10,7 +10,7 @@ To interface a **16×2 LCD display with Arduino UNO using an I2C module** and di
 * To reduce the number of GPIO pins required for LCD communication.
 * To interface a DHT11 temperature and humidity sensor with Arduino.
 * To display the sensor readings on the LCD.
-
+ 
 ### Hardware
 
 1. Arduino UNO
